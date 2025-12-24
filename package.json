@@ -1,0 +1,30 @@
+{
+  "name": "platformadsai",
+  "version": "1.0.0",
+  "description": "Facebook Ads Campaign Tool - Lead Generation with Messaging",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "create-campaign": "ts-node src/create-campaign.ts"
+  },
+  "keywords": [
+    "facebook-ads",
+    "lead-generation",
+    "messaging-ads",
+    "marketing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "facebook-nodejs-business-sdk": "^19.0.0",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
